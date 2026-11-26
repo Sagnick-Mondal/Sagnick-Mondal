@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" fill="none">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    @keyframes nodeBeat { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .beat1 { animation: nodeBeat 2.4s ease-in-out infinite; }
+    .beat2 { animation: nodeBeat 2.4s ease-in-out 0.8s infinite; }
+    .beat3 { animation: nodeBeat 2.4s ease-in-out 1.6s infinite; }
+  </style>
+
+  <!-- Card 1: Full-Stack Core -->
+  <rect x="1" y="1" width="270" height="218" rx="10" fill="#0d0d11" stroke="#26262a" stroke-width="1.5"/>
+  <rect x="16" y="16" width="8" height="8" fill="#ff3e3e" class="beat1"/>
+  <text x="32" y="24" class="mono" font-size="10.5" fill="#ff3e3e" font-weight="700" letter-spacing="1.2">PILLAR_01</text>
+  <text x="16" y="50" class="sans" font-size="17" font-weight="700" fill="#fcf9f2">Full-Stack Core</text>
+  <line x1="16" y1="64" x2="255" y2="64" stroke="#222228" stroke-width="1"/>
+  <text x="16" y="90" class="mono" font-size="11.5" fill="#a1a1aa">› React · Next.js · TypeScript</text>
+  <text x="16" y="114" class="mono" font-size="11.5" fill="#a1a1aa">› Node.js · Express · REST APIs</text>
+  <text x="16" y="138" class="mono" font-size="11.5" fill="#a1a1aa">› Python · FastAPI · Java</text>
+  <text x="16" y="162" class="mono" font-size="11.5" fill="#a1a1aa">› PostgreSQL · MongoDB · Redis</text>
+  <rect x="16" y="182" width="238" height="22" rx="4" fill="#16161b"/>
+  <text x="26" y="197" class="mono" font-size="10" fill="#71717a">REACT / NEXT / NODE / PYTHON</text>
+
+  <!-- Card 2: AI, Cloud & Security -->
+  <rect x="290" y="1" width="270" height="218" rx="10" fill="#0d0d11" stroke="#26262a" stroke-width="1.5"/>
+  <rect x="305" y="16" width="8" height="8" fill="#ff3e3e" class="beat2"/>
+  <text x="321" y="24" class="mono" font-size="10.5" fill="#ff3e3e" font-weight="700" letter-spacing="1.2">PILLAR_02</text>
+  <text x="305" y="50" class="sans" font-size="17" font-weight="700" fill="#fcf9f2">AI, Cloud &amp; Security</text>
+  <line x1="305" y1="64" x2="544" y2="64" stroke="#222228" stroke-width="1"/>
+  <text x="305" y="90" class="mono" font-size="11.5" fill="#a1a1aa">› Google Gemini API · XAI</text>
+  <text x="305" y="114" class="mono" font-size="11.5" fill="#a1a1aa">› OpenCV · Async Queues</text>
+  <text x="305" y="138" class="mono" font-size="11.5" fill="#a1a1aa">› Docker · CI/CD · Vercel</text>
+  <text x="305" y="162" class="mono" font-size="11.5" fill="#a1a1aa">› Linux · Cyber Security · DNS</text>
+  <rect x="305" y="182" width="238" height="22" rx="4" fill="#16161b"/>
+  <text x="315" y="197" class="mono" font-size="10" fill="#71717a">AI APIS / DOCKER / SECURITY</text>
+
+  <!-- Card 3: Motion & Mobile -->
+  <rect x="579" y="1" width="270" height="218" rx="10" fill="#0d0d11" stroke="#26262a" stroke-width="1.5"/>
+  <rect x="594" y="16" width="8" height="8" fill="#ff3e3e" class="beat3"/>
+  <text x="610" y="24" class="mono" font-size="10.5" fill="#ff3e3e" font-weight="700" letter-spacing="1.2">PILLAR_03</text>
+  <text x="594" y="50" class="sans" font-size="17" font-weight="700" fill="#fcf9f2">Motion &amp; Mobile</text>
+  <line x1="594" y1="64" x2="833" y2="64" stroke="#222228" stroke-width="1"/>
+  <text x="594" y="90" class="mono" font-size="11.5" fill="#a1a1aa">› Three.js · WebGL Shaders</text>
+  <text x="594" y="114" class="mono" font-size="11.5" fill="#a1a1aa">› GSAP · Framer Motion</text>
+  <text x="594" y="138" class="mono" font-size="11.5" fill="#a1a1aa">› React Native · Offline Sync</text>
+  <text x="594" y="162" class="mono" font-size="11.5" fill="#a1a1aa">› Tailwind CSS · Design Systems</text>
+  <rect x="594" y="182" width="238" height="22" rx="4" fill="#16161b"/>
+  <text x="604" y="197" class="mono" font-size="10" fill="#71717a">THREE.JS / GSAP / REACT NATIVE</text>
+</svg>
